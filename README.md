@@ -9,13 +9,18 @@ Webseite mit Demo: **https://textano.github.io/**
 - **Lokal im Browser:** TextAno ist eine einzelne HTML-Datei. Die Verarbeitung läuft im Browser; die Datei sperrt Netzwerkverbindungen (einzige Ausnahme: die Update-Prüfung nach Bestätigung, ohne Übertragung von Texten).
 - **Keine Installation:** Datei herunterladen und in einem aktuellen Browser öffnen. Kein Konto, kein Server.
 - **Pseudonymisierung, keine Anonymisierung:** TextAno behält die Zuordnung Platzhalter → Originalwert, damit die Antwort der KI zurückübersetzt werden kann. Im Sinne des Datenschutzrechts ist das eine Pseudonymisierung.
+- **Vorsichtige Vorgaben:** Erkennungsstufe «Streng», Geschlecht geht nicht an die KI; der Hinweis für die KI und «Zuordnung beibehalten» sind standardmässig eingeschaltet.
 - **Kontrolle beim Menschen:** Jede Ersetzung ist sichtbar und änderbar. Die Erkennung findet nicht jede Angabe – prüfen Sie das Ergebnis vor jeder Weitergabe.
-- **Vier Sprachen:** Deutsch, Französisch, Italienisch, Englisch; Schweizer Angaben (AHV-Nummer, UID, Kontrollschild, Postleitzahl) werden erkannt.
+- **Vier Sprachen:** Deutsch, Französisch, Italienisch, Englisch; Schweizer Angaben (AHV-Nummer, UID, Kontrollschild, Postleitzahl, Orts- und Gemeindenamen aus dem amtlichen Ortschaftenverzeichnis) werden erkannt.
 - **Preise:** Einfachmodus für private Zwecke gratis; für geschäftliche Nutzung und den Expertenmodus gibt es Monats- und Jahreslizenzen sowie eine einmalige Lifetime-Lizenz (Preise auf der Webseite).
 
 ## So erhalten Sie TextAno
 
 Mail an **textano@protonmail.com** – Sie erhalten die aktuelle TextAno-Datei und auf Wunsch eine Lizenz. Die aktuelle Version liegt zudem im öffentlichen Release-Ordner (Link auf der Webseite).
+
+## Quellen
+
+TextAno und die Demo enthalten Wortlisten aus fremden Quellen: English Speller Database (ESDB), Copyright 2000-2026 by Kevin Atkinson; Orts- und Gemeindenamen: Quelle Bundesamt für Landestopografie swisstopo (Amtliches Ortschaftenverzeichnis). Lizenztexte und weitere Angaben: Webseite, Abschnitt «Rechtliches» → «Quellen und Lizenzen», und im Tool unter «Credits & Lizenzen».
 
 ## Hinweis
 
