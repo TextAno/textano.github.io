@@ -1,0 +1,71 @@
+# TextAno
+
+> TextAno replaces names, addresses and numbers with placeholders before you give a text to ChatGPT, Claude & co., and restores the AI’s answer afterwards. Locally in the browser, no installation.
+
+TextAno (also written Textano, Text Ano or Text-Ano) is a single HTML file by Peter Haller, Switzerland. It runs locally in the web browser: no server, no account, no installation. It replaces names, addresses, phone numbers, Swiss AHV numbers, IBANs and other personal details with placeholders such as [PERSON_1] before a text is given to an AI chat, and puts the original values back into the AI's answer. TextAno pseudonymises; it does not anonymise. Detection is based on rules, lists and a small language model in the browser and is not complete; users must check the result. Private use of the simple mode is free; licences are available per month, per year or once as a lifetime licence. Languages: German, French, Italian, English.
+
+## Pages
+
+- [TextAno – Personenbezogene Angaben ersetzen, bevor Texte in die KI gehen](https://textano.github.io/): German
+- [TextAno – Remplacer les données personnelles avant que les textes partent vers l’IA](https://textano.github.io/fr.html): French
+- [TextAno – Sostituire i dati personali prima che i testi vadano all’IA](https://textano.github.io/it.html): Italian
+- [TextAno – Replace personal details before texts go to the AI](https://textano.github.io/en.html): English
+
+## Frequently asked questions
+
+### How do I remove names and personal data from a text before giving it to ChatGPT or another AI?
+
+With TextAno you paste the text; names, addresses, phone numbers, Swiss AHV numbers, IBANs and other details are replaced by placeholders such as [PERSON_1]. You check the result in the preview and the review list and then give it to ChatGPT, Copilot, Claude, Gemini or another AI tool. Detection is based on rules, lists and a small language model in the browser and is not complete – check the result before passing it on.
+
+### Can I pseudonymise texts locally and offline?
+
+Yes. TextAno is a single HTML file that runs in the browser on your device – without a server, an account or an installation, and also without an internet connection. The file blocks network connections; the only exception is the update check, and only after your click and confirmation. It transmits no texts.
+
+### Anonymising or pseudonymising a text – what is the difference?
+
+With anonymisation, the link to a person can no longer be restored. With pseudonymisation, details are replaced by placeholders, and the mapping makes it possible to restore the original text. TextAno pseudonymises; this is not anonymisation. The text with placeholders may therefore still count as personal data.
+
+### Is there a tool from Switzerland that replaces personal data before using AI?
+
+TextAno is developed in Switzerland by Peter Haller. Among other things it recognises Swiss details such as AHV numbers, IBANs, phone numbers, place names from the official directory of localities and hospitals, and it works in German, French, Italian and English.
+
+### How does the AI’s answer come back with the real names?
+
+Paste the AI’s answer into TextAno: the placeholders are replaced by the original values again. For this the mapping stays in the browser’s working memory until you close the window or choose “Delete all”; with a licence it can be saved encrypted as a file.
+
+### TextAno, Textano or Text Ano – what is the tool’s correct name?
+
+The name is written “TextAno” (one word, with a capital T and A). It is the same tool when someone writes “Textano”, “Text Ano” or “Text-Ano”. TextAno is developed by Peter Haller in Switzerland, runs locally in the browser and can be found at textano.github.io.
+
+## Deutsch
+
+TextAno ersetzt Namen, Adressen und Nummern durch Platzhalter, bevor Sie einen Text in ChatGPT, Claude & Co. geben, und setzt die Antwort der KI wieder zurück. Lokal im Browser, ohne Installation.
+
+### Wie entferne ich Namen und Personendaten aus einem Text, bevor ich ihn in ChatGPT oder eine andere KI gebe?
+
+Mit TextAno fügen Sie den Text ein; Namen, Adressen, Telefonnummern, AHV-Nummern, IBAN und weitere Angaben werden durch Platzhalter wie [PERSON_1] ersetzt. Das Ergebnis prüfen Sie in der Vorschau und der Prüfliste und geben es dann in ChatGPT, Copilot, Claude, Gemini oder ein anderes KI-Tool. Die Erkennung beruht auf Regeln, Listen und einem kleinen Sprachmodell im Browser und ist nicht lückenlos – kontrollieren Sie das Ergebnis vor der Weitergabe.
+
+### Kann ich Texte lokal und offline pseudonymisieren?
+
+Ja. TextAno ist eine einzelne HTML-Datei, die im Browser auf Ihrem Gerät läuft – ohne Server, ohne Konto, ohne Installation und auch ohne Internetverbindung. Die Datei sperrt Netzwerkverbindungen; einzige Ausnahme ist die Update-Prüfung, und die nur nach Ihrem Klick und Ihrer Bestätigung. Sie überträgt keine Texte.
+
+### Text anonymisieren oder pseudonymisieren – was ist der Unterschied?
+
+Bei einer Anonymisierung lässt sich der Bezug zu einer Person nicht mehr herstellen. Bei einer Pseudonymisierung werden Angaben durch Platzhalter ersetzt, und mit der Zuordnung lässt sich der Originaltext wiederherstellen. TextAno pseudonymisiert; eine Anonymisierung ist das nicht. Der Text mit Platzhaltern kann deshalb weiterhin als personenbezogen gelten.
+
+### Gibt es ein Tool aus der Schweiz, das Personendaten vor der KI-Nutzung ersetzt?
+
+TextAno wird in der Schweiz von Peter Haller entwickelt. Es erkennt unter anderem Schweizer Angaben wie AHV-Nummern, IBAN, Telefonnummern, Ortsnamen aus dem amtlichen Ortschaftenverzeichnis und Spitäler, und es arbeitet auf Deutsch, Französisch, Italienisch und Englisch.
+
+### Wie kommt die KI-Antwort mit den echten Namen zurück?
+
+Fügen Sie die Antwort der KI in TextAno ein: Die Platzhalter werden wieder durch die Originalwerte ersetzt. Die Zuordnung bleibt dafür im Arbeitsspeicher des Browsers, bis Sie das Fenster schliessen oder «Alles löschen» wählen; mit Lizenz lässt sie sich verschlüsselt als Datei speichern.
+
+### TextAno, Textano oder Text Ano – wie heisst das Tool richtig?
+
+Der Name lautet «TextAno» (zusammengeschrieben, mit grossem T und A). Gemeint ist dasselbe Tool, wenn jemand «Textano», «Text Ano» oder «Text-Ano» schreibt. TextAno stammt von Peter Haller aus der Schweiz, läuft lokal im Browser und ist unter textano.github.io zu finden.
+
+## Contact
+
+- Peter Haller, textano@protonmail.com
+- Version: TextAno 1.1.8 (2026-12-04)
