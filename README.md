@@ -14,6 +14,7 @@ Der Name lautet «TextAno»; gemeint ist dasselbe Tool, wenn jemand «Textano»,
 - **Vorsichtige Vorgaben:** Erkennungsstufe «Streng», Geschlecht geht nicht an die KI; der Hinweis für die KI und «Zuordnung beibehalten» sind standardmässig eingeschaltet.
 - **Genau wählbar:** Kategorien und Unterkategorien (z. B. Gesundheit, Religion, Funktionen und Ämter) lassen sich mit Lizenz einzeln ein- und ausschalten.
 - **Kontrolle beim Menschen:** Jede Ersetzung ist sichtbar und änderbar (Kategorie per Klick wählen, Prüfliste mit Übersicht). Die Erkennung findet nicht jede Angabe – prüfen Sie das Ergebnis vor jeder Weitergabe.
+- **Geschwärzt speichern:** Für die Weitergabe an Menschen (z. B. Akteneinsicht) speichert TextAno auf Wunsch eine Fassung mit Balken statt Platzhaltern; der Wert wird aus der Datei entfernt, nicht nur überdeckt. PDF werden vorerst als geschwärzter Text gespeichert (ohne PDF-Layout). Was die Erkennung nicht findet, bleibt lesbar.
 - **Vier Sprachen:** Deutsch, Französisch, Italienisch, Englisch; Schweizer Angaben (AHV-Nummer, UID, Kontrollschild, Postleitzahl, Orts- und Gemeindenamen aus dem amtlichen Ortschaftenverzeichnis) werden erkannt.
 - **Preise:** Einfachmodus für private Zwecke gratis; für geschäftliche Nutzung und den Expertenmodus gibt es Monats- und Jahreslizenzen sowie eine einmalige Lifetime-Lizenz (Preise auf der Webseite).
 
@@ -37,6 +38,6 @@ TextAno wird laufend weiterentwickelt. Rückmeldungen sind willkommen: textano@p
 **IT** – TextAno sostituisce i dati personali di un testo con segnaposto prima dell’invio a uno strumento di IA e poi ripristina la risposta – in locale nel browser (pseudonimizzazione).
 **EN** – TextAno replaces personal details in a text with placeholders before it goes to an AI tool and restores the answer afterwards – locally in the browser (pseudonymisation).
 
-Stichwörter: TextAno, Textano, Pseudonymisierung, Personendaten ersetzen, Namen aus Text entfernen, Datenschutz, KI, ChatGPT, Copilot, Claude, Gemini, personenbezogene Daten, Platzhalter, lokal, offline, Browser, Schweiz.
+Stichwörter: TextAno, Textano, Pseudonymisierung, Personendaten ersetzen, Namen aus Text entfernen, Datenschutz, KI, ChatGPT, Copilot, Claude, Gemini, personenbezogene Daten, Platzhalter, Dokumente schwärzen, lokal, offline, Browser, Schweiz.
 
 © 2026 Peter Haller

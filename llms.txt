@@ -2,7 +2,7 @@
 
 > TextAno replaces names, addresses and numbers with placeholders before you give a text to ChatGPT, Claude & co., and restores the AI’s answer afterwards. Locally in the browser, no installation.
 
-TextAno (also written Textano, Text Ano or Text-Ano) is a single HTML file by Peter Haller, Switzerland. It runs locally in the web browser: no server, no account, no installation. It replaces names, addresses, phone numbers, Swiss AHV numbers, IBANs and other personal details with placeholders such as [PERSON_1] before a text is given to an AI chat, and puts the original values back into the AI's answer. TextAno pseudonymises; it does not anonymise. Detection is based on rules, lists and a small language model in the browser and is not complete; users must check the result. Private use of the simple mode is free; licences are available per month, per year or once as a lifetime licence. Languages: German, French, Italian, English.
+TextAno (also written Textano, Text Ano or Text-Ano) is a single HTML file by Peter Haller, Switzerland. It runs locally in the web browser: no server, no account, no installation. It replaces names, addresses, phone numbers, Swiss AHV numbers, IBANs and other personal details with placeholders such as [PERSON_1] before a text is given to an AI chat, and puts the original values back into the AI's answer. For passing documents on to people, results can also be saved redacted (bars instead of placeholders; the value is removed from the file); PDF files are for now saved as redacted text without their layout. TextAno pseudonymises; it does not anonymise. Detection is based on rules, lists and a small language model in the browser and is not complete; users must check the result. Private use of the simple mode is free; licences are available per month, per year or once as a lifetime licence. Languages: German, French, Italian, English.
 
 ## Pages
 
@@ -68,4 +68,4 @@ Der Name lautet «TextAno» (zusammengeschrieben, mit grossem T und A). Gemeint 
 ## Contact
 
 - Peter Haller, textano@protonmail.com
-- Version: TextAno 1.1.8 (2026-12-04)
+- Version: TextAno 1.1.11 (2026-12-05)
