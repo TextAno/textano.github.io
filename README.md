@@ -9,14 +9,15 @@ Der Name lautet «TextAno»; gemeint ist dasselbe Tool, wenn jemand «Textano»,
 ## Das Wichtigste in Kürze
 
 - **Lokal im Browser:** TextAno ist eine einzelne HTML-Datei. Die Verarbeitung läuft im Browser; die Datei sperrt Netzwerkverbindungen (einzige Ausnahme: die Update-Prüfung nach Bestätigung, ohne Übertragung von Texten).
-- **Keine Installation:** Datei herunterladen und in einem aktuellen Browser öffnen. Kein Konto, kein Server.
+- **Keine Installation:** Datei herunterladen und in einem aktuellen Browser öffnen. Kein Konto, kein Server. Empfohlen: aktuelle Version von Chrome oder Edge.
 - **Pseudonymisierung, keine Anonymisierung:** TextAno behält die Zuordnung Platzhalter → Originalwert, damit die Antwort der KI zurückübersetzt werden kann. Im Sinne des Datenschutzrechts ist das eine Pseudonymisierung.
 - **Vorsichtige Vorgaben:** Erkennungsstufe «Streng», Geschlecht geht nicht an die KI; der Hinweis für die KI und «Zuordnung beibehalten» sind standardmässig eingeschaltet.
 - **Genau wählbar:** Kategorien und Unterkategorien (z. B. Gesundheit, Religion, Funktionen und Ämter) lassen sich mit Lizenz einzeln ein- und ausschalten.
 - **Kontrolle beim Menschen:** Jede Ersetzung ist sichtbar und änderbar (Kategorie per Klick wählen, Prüfliste mit Übersicht). Die Erkennung findet nicht jede Angabe – prüfen Sie das Ergebnis vor jeder Weitergabe.
-- **Geschwärzt speichern:** Für die Weitergabe an Menschen (z. B. Akteneinsicht) speichert TextAno auf Wunsch eine Fassung mit Balken statt Platzhaltern; der Wert wird aus der Datei entfernt, nicht nur überdeckt. «PDF geschwärzt» speichert ein PDF mit erhaltenem Layout; was sich nicht sicher schwärzen lässt (z. B. gescannte Seiten, Formulare), lehnt TextAno mit Grund ab. TXT und Word geschwärzt gehen ohne Lizenz; «mit Layout», ZIP und «PDF geschwärzt» brauchen eine Lizenz. Was die Erkennung nicht findet, bleibt lesbar.
+- **Geschwärzt speichern:** Für die Weitergabe an Menschen (z. B. Akteneinsicht) speichert TextAno auf Wunsch eine Fassung mit Balken statt Platzhaltern; der Wert wird aus der Datei entfernt, nicht nur überdeckt. «PDF geschwärzt» speichert ein PDF mit erhaltenem Layout; ausgefüllte Formularfelder werden als fester Inhalt übernommen und geschwärzt; was sich nicht sicher schwärzen lässt (z. B. gescannte Seiten, digital signierte Formulare), lehnt TextAno mit Grund ab. TXT und Word geschwärzt gehen ohne Lizenz; «mit Layout», ZIP und «PDF geschwärzt» brauchen eine Lizenz. Was die Erkennung nicht findet, bleibt lesbar.
 - **Vier Sprachen:** Deutsch, Französisch, Italienisch, Englisch; Schweizer Angaben (AHV-Nummer, UID, Kontrollschild, Postleitzahl, Orts- und Gemeindenamen aus dem amtlichen Ortschaftenverzeichnis) werden erkannt.
-- **Preise:** Einfachmodus für private Zwecke gratis; für geschäftliche Nutzung und den Expertenmodus gibt es Monats- und Jahreslizenzen sowie eine einmalige Lifetime-Lizenz (Preise auf der Webseite).
+- **Datenschutz:** keine Telemetrie, keine automatischen Fehlerberichte; die einzige Netzverbindung ist die Update-Prüfung nach Ihrer Bestätigung. Die vollständige Datenschutz-Zusammenfassung (Datenfluss, Speicherorte, Schutzmassnahmen, Hinweise für die Datenschutz-Folgenabschätzung) erhalten Sie per Mail.
+- **Preise:** Gratisversion für private Zwecke; für geschäftliche Nutzung und die lizenzpflichtigen Funktionen (einschliesslich Expertenmodus) gibt es Monats- und Jahreslizenzen sowie eine einmalige Lifetime-Lizenz (Preise auf der Webseite).
 
 ## So erhalten Sie TextAno
 
