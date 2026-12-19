@@ -19,7 +19,7 @@ With TextAno you paste the text; names, addresses, phone numbers, Swiss AHV numb
 
 ### Can I pseudonymise texts locally and offline?
 
-Yes. TextAno is a single HTML file that runs in the browser on your device – without a server, an account or an installation, and also without an internet connection. The file blocks network connections; the only exception is the update check, and only after your click and confirmation. It transmits no texts.
+Yes. TextAno is a single HTML file that runs in the browser on your device – without a server, an account or an installation, and also without an internet connection. The file blocks network connections; the only exception is the update check, which only runs if you expressly confirm it or have switched on the automatic update check. It transmits no texts.
 
 ### Anonymising or pseudonymising a text – what is the difference?
 
@@ -47,7 +47,7 @@ Mit TextAno fügen Sie den Text ein; Namen, Adressen, Telefonnummern, AHV-Nummer
 
 ### Kann ich Texte lokal und offline pseudonymisieren?
 
-Ja. TextAno ist eine einzelne HTML-Datei, die im Browser auf Ihrem Gerät läuft – ohne Server, ohne Konto, ohne Installation und auch ohne Internetverbindung. Die Datei sperrt Netzwerkverbindungen; einzige Ausnahme ist die Update-Prüfung, und die nur nach Ihrem Klick und Ihrer Bestätigung. Sie überträgt keine Texte.
+Ja. TextAno ist eine einzelne HTML-Datei, die im Browser auf Ihrem Gerät läuft – ohne Server, ohne Konto, ohne Installation und auch ohne Internetverbindung. Die Datei sperrt Netzwerkverbindungen; einzige Ausnahme ist die Update-Prüfung, und die läuft nur, wenn Sie sie ausdrücklich bestätigen oder die automatische Update-Prüfung eingeschaltet haben. Sie überträgt keine Texte.
 
 ### Text anonymisieren oder pseudonymisieren – was ist der Unterschied?
 
@@ -68,4 +68,4 @@ Der Name lautet «TextAno» (zusammengeschrieben, mit grossem T und A). Gemeint 
 ## Contact
 
 - Peter Haller, textano@protonmail.com
-- Version: TextAno 1.1.65 (2026-12-14)
+- Version: TextAno 1.1.85 (2026-12-19)
