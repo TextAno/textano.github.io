@@ -19,9 +19,9 @@ Der Name lautet «TextAno»; gemeint ist dasselbe Tool, wenn jemand «Textano»,
 - **Datenschutz:** keine Telemetrie, keine automatischen Fehlerberichte; die einzige Netzverbindung ist die Update-Prüfung, nach Ihrer Bestätigung oder – wenn Sie es einschalten – automatisch beim Start (Voreinstellung: aus). Die vollständige Datenschutz-Zusammenfassung (Datenfluss, Speicherorte, Schutzmassnahmen, Hinweise für die Datenschutz-Folgenabschätzung) erhalten Sie per Mail.
 - **Preise:** Gratisversion für private Zwecke (auch der Selbsttest der Erkennung ist gratis); für geschäftliche Nutzung und die lizenzpflichtigen Funktionen (einschliesslich Expertenmodus) gibt es Monats- und Jahreslizenzen sowie eine einmalige Lifetime-Lizenz (Preise auf der Webseite).
 
-## So erhalten Sie TextAno
+## Download und Lizenz
 
-Mail an **textano@protonmail.com** – Sie erhalten die aktuelle TextAno-Datei und auf Wunsch eine Lizenz. Die aktuelle Version liegt zudem im öffentlichen Release-Ordner (Link auf der Webseite).
+Die aktuelle Version liegt im öffentlichen Release-Ordner (Link «Download (Release-Ordner)» auf der Webseite). Für den privaten Gebrauch ist TextAno gratis; für die geschäftliche Nutzung und alle Funktionen braucht es eine Lizenz. Lizenzen lassen sich auf der Webseite im Abschnitt «Preise» berechnen und per Mail bestellen (die Webseite speichert und sendet nichts). Fragen: **textano@protonmail.com**
 
 ## Quellen
 
